@@ -1,0 +1,47 @@
+{
+  "source": "https://www.kaggle.com/datasets/datatattle/covid-19-nlp-text-classification",
+  "sha256": "684ff5f7382c7de2a3beb06fdc8d15520ab982f08b8124254b0c62586d146915",
+  "raw_shape": [
+    41157,
+    6
+  ],
+  "clean_rows": 41148,
+  "counts": {
+    "Positive": 18044,
+    "Negative": 15393,
+    "Neutral": 7711
+  },
+  "label_mapping": {
+    "0": "Negative",
+    "1": "Neutral",
+    "2": "Positive"
+  },
+  "seed": 42,
+  "splits": {
+    "train": {
+      "n": 28802,
+      "class_counts": {
+        "Positive": 12630,
+        "Negative": 10775,
+        "Neutral": 5397
+      }
+    },
+    "validation": {
+      "n": 6173,
+      "class_counts": {
+        "Positive": 2707,
+        "Negative": 2309,
+        "Neutral": 1157
+      }
+    },
+    "test": {
+      "n": 6173,
+      "class_counts": {
+        "Positive": 2707,
+        "Negative": 2309,
+        "Neutral": 1157
+      }
+    }
+  },
+  "duplicates_or_invalid_removed": 9
+}

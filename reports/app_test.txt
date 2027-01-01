@@ -1,0 +1,3 @@
+Verified 2027-01-01 on CPU
+pytest: 5 passed, 1 dependency deprecation warning
+Streamlit AppTest: two real saved models available; each predicted Positive for synthetic example; BiLSTM confidence 97.9%, DistilBERT 92.8%. Empty-input validation passed for both. No exceptions or errors. Confidence probabilities not calibrated.

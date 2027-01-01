@@ -1,0 +1,12 @@
+/data/
+/models/
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/
+*.safetensors
+*.keras
+*.bin
+*.pt
+*.pkl
